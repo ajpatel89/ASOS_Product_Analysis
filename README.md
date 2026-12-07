@@ -16,7 +16,7 @@ Inventory stockouts represent a silent killer of retail conversion rates and cus
 
 ## 🛠️ Tech Stack & Dependencies
 
-*   **Language:** Python 3.15
+*   **Language:** Python 3.x
 *   **Libraries:**
     *   `pandas` — Data manipulation, cleaning, and aggregation
     *   `numpy` — Numerical operations
@@ -45,6 +45,8 @@ Brands are aggregated by average price, mean stockout rate, total lost revenue, 
 
 ## 📊 Key Findings & Insights
 
+![Brand Strategy Scatter Plot](scatterplot.png)
+
 *   **Top-Right Quadrant (High Price, High Stockout Rate):** 
     *   *Brands:* TopshopLove, Pull&BearThrow, Mango, VilaAll, Naked.
     *   *Insight:* Mid-to-premium lines experiencing high stockout velocity. These represent critical tiers where inventory availability must be protected to capture higher-margin sales.
@@ -65,5 +67,3 @@ Brands are aggregated by average price, mean stockout rate, total lost revenue, 
 4.  **Audit Pricing and Stockout Thresholds Across Premium Lines:** Examine why ultra-premium lines maintain lower stockout rates to verify whether capital is tied up in slow-moving inventory.
 
 ---
-
-
